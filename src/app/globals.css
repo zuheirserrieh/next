@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --sand: #f7f1e8;
+  --stone: #f0e6d9;
+  --ink: #161b22;
+  --copper: #b36a32;
+  --sea: #1e6f74;
+}
+
+@theme {
+  --color-sand: var(--sand);
+  --color-stone: var(--stone);
+  --color-ink: var(--ink);
+  --color-copper: var(--copper);
+  --color-sea: var(--sea);
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+}
+
+@layer base {
+  body {
+    @apply bg-sand text-slate-900;
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .section-title {
+    @apply text-sm font-semibold uppercase tracking-[0.3em] text-copper;
+  }
+
+  .glass-panel {
+    @apply rounded-3xl border border-white/60 bg-white/70 shadow-[0_20px_50px_rgba(15,23,42,0.08)];
+  }
+}
