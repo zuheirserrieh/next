@@ -1,0 +1,358 @@
+{
+  "roles": [
+    {
+      "id": "admin",
+      "name": "Administrator",
+      "description": "Full access to all content and settings.",
+      "permissions": ["*"]
+    },
+    {
+      "id": "content_editor",
+      "name": "Content Editor",
+      "description": "Can edit site pages, services, and projects.",
+      "permissions": ["home", "about", "services", "projects"]
+    },
+    {
+      "id": "blog_editor",
+      "name": "Blog Editor",
+      "description": "Can manage blog posts only.",
+      "permissions": ["blog"]
+    },
+    {
+      "id": "news_editor",
+      "name": "News Editor",
+      "description": "Can manage news posts only.",
+      "permissions": ["news"]
+    },
+    {
+      "id": "projects_editor",
+      "name": "Projects Editor",
+      "description": "Can manage projects and view inquiries.",
+      "permissions": ["projects", "submissions"]
+    },
+    {
+      "id": "contact_manager",
+      "name": "Contact Manager",
+      "description": "Can view contact and project submissions.",
+      "permissions": ["submissions", "contact"]
+    },
+    {
+      "id": "marketing_manager",
+      "name": "Marketing Manager",
+      "description": "Can manage blog, news, and homepage content.",
+      "permissions": ["home", "blog", "news"]
+    }
+  ],
+  "users": [
+    {
+      "id": "user-admin",
+      "name": "Avery Collins",
+      "email": "admin@zuheir.com",
+      "passwordHash": "2847a0944a30b7345512441425ae805b:c644af3bde3789b01e698bf850025097c68acecc5b1b2dddb23a8ff29bbf942f808db73707270862bfbbb13f1f960806faa3b3e2c3507f203e160e30d2ec85bb",
+      "role": "admin",
+      "createdAt": "2026-03-25T14:13:53.487Z"
+    },
+    {
+      "id": "user-content",
+      "name": "Morgan Lee",
+      "email": "content@zuheir.com",
+      "passwordHash": "754b98212ab2f7bfc349aac04b5c8be6:1f2e31a33098ab79af101acf6142d8c3cd7c2b0794658aa4fb04ed2c66d154f49a42dd4c16b251ee6dd9cada93c942388db90a8a93c35fc8ac720c79ec5bf358",
+      "role": "content_editor",
+      "createdAt": "2026-03-25T14:13:53.487Z"
+    },
+    {
+      "id": "user-blog",
+      "name": "Jamie Patel",
+      "email": "blog@zuheir.com",
+      "passwordHash": "754b98212ab2f7bfc349aac04b5c8be6:1f2e31a33098ab79af101acf6142d8c3cd7c2b0794658aa4fb04ed2c66d154f49a42dd4c16b251ee6dd9cada93c942388db90a8a93c35fc8ac720c79ec5bf358",
+      "role": "blog_editor",
+      "createdAt": "2026-03-25T14:13:53.487Z"
+    },
+    {
+      "id": "user-news",
+      "name": "Taylor Nguyen",
+      "email": "news@zuheir.com",
+      "passwordHash": "754b98212ab2f7bfc349aac04b5c8be6:1f2e31a33098ab79af101acf6142d8c3cd7c2b0794658aa4fb04ed2c66d154f49a42dd4c16b251ee6dd9cada93c942388db90a8a93c35fc8ac720c79ec5bf358",
+      "role": "news_editor",
+      "createdAt": "2026-03-25T14:13:53.487Z"
+    },
+    {
+      "id": "user-projects",
+      "name": "Riley Jordan",
+      "email": "projects@zuheir.com",
+      "passwordHash": "754b98212ab2f7bfc349aac04b5c8be6:1f2e31a33098ab79af101acf6142d8c3cd7c2b0794658aa4fb04ed2c66d154f49a42dd4c16b251ee6dd9cada93c942388db90a8a93c35fc8ac720c79ec5bf358",
+      "role": "projects_editor",
+      "createdAt": "2026-03-25T14:13:53.487Z"
+    },
+    {
+      "id": "user-contact",
+      "name": "Casey Rivera",
+      "email": "contact@zuheir.com",
+      "passwordHash": "754b98212ab2f7bfc349aac04b5c8be6:1f2e31a33098ab79af101acf6142d8c3cd7c2b0794658aa4fb04ed2c66d154f49a42dd4c16b251ee6dd9cada93c942388db90a8a93c35fc8ac720c79ec5bf358",
+      "role": "contact_manager",
+      "createdAt": "2026-03-25T14:13:53.487Z"
+    },
+    {
+      "id": "user-marketing",
+      "name": "Jordan Kim",
+      "email": "marketing@zuheir.com",
+      "passwordHash": "754b98212ab2f7bfc349aac04b5c8be6:1f2e31a33098ab79af101acf6142d8c3cd7c2b0794658aa4fb04ed2c66d154f49a42dd4c16b251ee6dd9cada93c942388db90a8a93c35fc8ac720c79ec5bf358",
+      "role": "marketing_manager",
+      "createdAt": "2026-03-25T14:13:53.487Z"
+    }
+  ],
+  "sessions": [],
+  "pages": {
+    "home": {
+      "heroTitle": "Zuheir Realty\nGrounded development advice for ambitious urban projects.",
+      "heroSubtitle": "We help sponsors and operators shape residential and mixed-use projects with clearer positioning, stronger storytelling, and better market fit.",
+      "heroCta": "See recent projects",
+      "heroCtaLink": "/projects",
+      "heroNote": "Working across Chicago, Austin, and the Pacific Northwest.",
+      "metrics": [
+        {
+          "label": "Projects Advised",
+          "value": "42"
+        },
+        {
+          "label": "Square Feet",
+          "value": "3.2M"
+        },
+        {
+          "label": "Average Lease-Up",
+          "value": "89%"
+        }
+      ],
+      "featuredTitle": "From site strategy to market launch",
+      "featuredBody": "Zuheir supports the critical decisions that shape a project early: positioning, design direction, leasing strategy, and investor-facing communication."
+    },
+    "about": {
+      "title": "About Zuheir",
+      "body": "Zuheir is a small advisory studio for developers who want sharper decisions before a project reaches the market. We bring together market perspective, design direction, and commercial thinking so the story behind a site holds up in real conversations with partners, brokers, and future residents.",
+      "highlights": [
+        {
+          "title": "Studio-Led Strategy",
+          "text": "Design, research, and delivery planning are handled as one conversation so projects stay coherent from concept through launch."
+        },
+        {
+          "title": "Neighborhood Intelligence",
+          "text": "We start with the block, the competition, and the local demand story before making claims about amenities or positioning."
+        },
+        {
+          "title": "Capital Alignment",
+          "text": "We translate design and operating choices into language that makes sense to sponsors, investors, and leasing teams."
+        }
+      ]
+    },
+    "services": {
+      "title": "Services",
+      "body": "We focus on the decisions that shape how a project is understood, priced, and brought to market.",
+      "highlights": [
+        {
+          "title": "Development Advisory",
+          "text": "Site evaluation, entitlement planning, and early-stage feasibility grounded in local context."
+        },
+        {
+          "title": "Design + Placemaking",
+          "text": "Amenity planning, brand direction, and architectural coordination that support a clear market position."
+        },
+        {
+          "title": "Leasing Launch",
+          "text": "Broker materials, pre-leasing narratives, and launch planning built for teams that need momentum before opening day."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Let's talk about the project in front of you.",
+      "body": "Send the site details, timeline, and what is currently stuck. We respond within two business days with a clear recommendation on the next step.",
+      "address": "2301 W. Lake Street, Suite 400, Chicago, IL",
+      "email": "hello@zuheir.com",
+      "phone": "+1 (312) 555-0194"
+    }
+  },
+  "services": [
+    {
+      "id": "service-market-positioning",
+      "title": "Market Positioning",
+      "description": "Competitive review, audience definition, and amenity narratives that are specific enough to guide decisions.",
+      "icon": "Compass"
+    },
+    {
+      "id": "service-design-governance",
+      "title": "Design Governance",
+      "description": "Design standards, consultant coordination, and review structures that keep execution aligned.",
+      "icon": "Blueprint"
+    },
+    {
+      "id": "service-investor-comms",
+      "title": "Investor Communications",
+      "description": "Updates, decks, and reporting language that make progress legible to capital partners.",
+      "icon": "Signal"
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-aurora-wharf",
+      "slug": "aurora-wharf-residences",
+      "title": "Aurora Wharf Residences",
+      "summary": "A 22-story mixed-use tower with a strong wellness and work-from-home offer.",
+      "description": "Aurora Wharf brings 310 residences to the riverfront with a biophilic lobby and a coworking suite designed for hybrid routines. Our team supported entitlement strategy and built the leasing narrative.",
+      "location": "Chicago, IL",
+      "status": "Leasing",
+      "coverImage": "/images/project-aurora.svg",
+      "gallery": [
+        "/images/project-aurora.svg",
+        "/images/project-riverline.svg",
+        "/images/project-harborlight.svg"
+      ],
+      "details": [
+        {
+          "label": "Units",
+          "value": "310"
+        },
+        {
+          "label": "Delivery",
+          "value": "Q2 2025"
+        },
+        {
+          "label": "Positioning",
+          "value": "Luxury Urban"
+        }
+      ]
+    },
+    {
+      "id": "project-riverline-house",
+      "slug": "riverline-house",
+      "title": "Riverline House",
+      "summary": "Adaptive reuse of a historic mill into 140 loft-style residences.",
+      "description": "Riverline House pairs historic character with hospitality-inspired shared spaces and a rooftop conservatory. Zuheir shaped the amenity plan and aligned the brand story.",
+      "location": "Portland, OR",
+      "status": "Stabilized",
+      "coverImage": "/images/project-riverline.svg",
+      "gallery": [
+        "/images/project-riverline.svg",
+        "/images/project-harborlight.svg"
+      ],
+      "details": [
+        {
+          "label": "Units",
+          "value": "140"
+        },
+        {
+          "label": "Delivery",
+          "value": "Q4 2023"
+        },
+        {
+          "label": "Positioning",
+          "value": "Boutique Loft"
+        }
+      ]
+    },
+    {
+      "id": "project-harborlight-commons",
+      "slug": "harborlight-commons",
+      "title": "Harborlight Commons",
+      "summary": "A waterfront neighborhood of townhomes anchored by small-format retail.",
+      "description": "Harborlight Commons combines 96 townhomes with a retail promenade planned to feel active year-round. We advised on leasing, tenant mix, and launch strategy.",
+      "location": "Tacoma, WA",
+      "status": "Pre-Leasing",
+      "coverImage": "/images/project-harborlight.svg",
+      "gallery": [
+        "/images/project-harborlight.svg",
+        "/images/project-aurora.svg"
+      ],
+      "details": [
+        {
+          "label": "Homes",
+          "value": "96"
+        },
+        {
+          "label": "Delivery",
+          "value": "Q1 2026"
+        },
+        {
+          "label": "Positioning",
+          "value": "Waterfront"
+        }
+      ]
+    }
+  ],
+  "blog": [
+    {
+      "id": "blog-hybrid-amenities",
+      "slug": "designing-amenities-for-hybrid-living",
+      "title": "Designing amenities for hybrid living",
+      "excerpt": "How to rethink amenity floors as wellness, work, and social ecosystems.",
+      "content": "Hybrid living calls for amenity programs that flex across the day. We prioritize layered spaces, including quiet zones, social lounges, and small event areas, so residents can move naturally between focused work and downtime.",
+      "coverImage": "/images/blog-studio.svg",
+      "publishedAt": "2026-03-25T14:13:53.487Z"
+    },
+    {
+      "id": "blog-investor-updates",
+      "slug": "the-investor-update-format-that-builds-trust",
+      "title": "The investor update format that builds trust",
+      "excerpt": "A simple cadence for communicating development progress and leasing momentum.",
+      "content": "We recommend a quarterly update that blends story, metrics, and next steps. Lead with progress highlights, follow with a dashboard of leasing KPIs, then outline the next 90-day plan. Consistency builds momentum with capital partners.",
+      "coverImage": "/images/blog-studio.svg",
+      "publishedAt": "2026-03-25T14:13:53.487Z"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-austin-studio",
+      "slug": "zuheir-launches-austin-studio",
+      "title": "Zuheir launches Austin studio",
+      "excerpt": "The new office expands our advisory and placemaking services in Texas.",
+      "content": "Our Austin studio is now open, supporting mixed-use projects across the region. The team will focus on entitlement strategy, brand positioning, and leasing launch for urban infill developments.",
+      "coverImage": "/images/news-market.svg",
+      "publishedAt": "2026-03-25T14:13:53.487Z"
+    },
+    {
+      "id": "news-harborlight-award",
+      "slug": "harborlight-commons-wins-urban-design-award",
+      "title": "Harborlight Commons wins urban design award",
+      "excerpt": "The waterfront project receives the 2025 Regional Placemaking honor.",
+      "content": "The Harborlight Commons team was recognized for its people-first waterfront programming and adaptive stormwater landscape. We are proud to have guided the leasing strategy and brand narrative.",
+      "coverImage": "/images/news-market.svg",
+      "publishedAt": "2026-03-25T14:13:53.487Z"
+    }
+  ],
+  "contactSubmissions": [
+    {
+      "id": "contact-submission-1",
+      "name": "Olivia Brooks",
+      "email": "olivia@lakeside.dev",
+      "subject": "Mixed-use feasibility review",
+      "message": "We are evaluating a 14-acre infill site and need help shaping the residential mix before design development starts.",
+      "createdAt": "2026-03-27T10:15:00.000Z"
+    },
+    {
+      "id": "contact-submission-2",
+      "name": "Noah Carter",
+      "email": "noah@ridgecapital.com",
+      "subject": "Leasing launch support",
+      "message": "Looking for support on pre-leasing strategy, broker materials, and positioning for a tower opening in Q1 2027.",
+      "createdAt": "2026-03-26T08:30:00.000Z"
+    }
+  ],
+  "projectInquiries": [
+    {
+      "id": "project-inquiry-1",
+      "projectId": "project-aurora-wharf",
+      "name": "Sophia Bennett",
+      "email": "sophia@northshorepartners.com",
+      "phone": "+1 (773) 555-0119",
+      "message": "Interested in a similar positioning strategy for a riverfront high-rise in Milwaukee. Please share availability next week.",
+      "createdAt": "2026-03-28T11:45:00.000Z"
+    },
+    {
+      "id": "project-inquiry-2",
+      "projectId": "project-harborlight-commons",
+      "name": "Ethan Ross",
+      "email": "ethan@harbordev.co",
+      "phone": "+1 (206) 555-0132",
+      "message": "We are preparing a waterfront townhome launch and want guidance on amenities, tenant mix, and launch materials.",
+      "createdAt": "2026-03-27T16:20:00.000Z"
+    }
+  ]
+}

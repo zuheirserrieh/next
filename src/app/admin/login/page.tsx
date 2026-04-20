@@ -44,9 +44,7 @@ export default async function LoginPage({
             Sign in
           </button>
         </form>
-        <div className="text-xs text-slate-500">
-          Default admin: admin@zuheir.com / admin123
-        </div>
+        <div className="text-xs text-slate-500">Demo credentials are listed in the README.</div>
       </div>
     </div>
   );
